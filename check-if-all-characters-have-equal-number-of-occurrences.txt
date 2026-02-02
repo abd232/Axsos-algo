@@ -1,0 +1,22 @@
+class Solution(object):
+    def areOccurrencesEqual(self, s):
+        """
+        :type s: str
+        :rtype: bool
+        """
+        map = {}
+        for x in s:
+            if x in map:
+                map[x] += 1
+            else:
+                map[x] = 1
+
+        values = map.values()
+        
+        for x in values:
+            if values[0] != x:
+                return False
+        
+        return True
+
+        
